@@ -1,0 +1,19 @@
+spring:
+  datasource:
+    #    url: jdbc:postgresql://host.docker.internal:5432/yalcoestore_v1
+    url: jdbc:postgresql://localhost:5432/yalcoestore_v1
+    #    url: jdbc:postgresql://localhost:6666/yalcoestore_docker
+    #    url: jdbc:postgresql://postgresqlyestore/yalcoestore_docker_compose
+    username: yalcoestore
+    password: yalcoestore
+    #    url: jdbc:postgresql://db:5432/estorecompose
+    #    username: yalcoestore
+    #    password: yalcoesrore26
+    hikari:
+      initializationFailTimeout: 60000
+      connectionTimeout: 30000
+    driver-class: org.postgresql.Driver
+  liquibase:
+    enabled: true
+  application:
+    name: stock.replenishment.api
